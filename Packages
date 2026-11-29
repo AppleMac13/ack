@@ -41883,3 +41883,147 @@ Author: zqbb
 Installed-Size: 160
 Pre-Depends: rootless-compat(>= 0.9)
 icon: https://huayuarc.github.io/icon/wechatfuk.png
+
+Package: com.sukigisk.font.misans
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.misans_1.0.0_all.deb
+Size: 68836358
+MD5sum: 8f4a49e1fa75dc71e99670e084af197a
+SHA1: e585f0f5ed4a51d809e968b660ae78d2b08df742
+SHA256: e98006bb78a54f060ae4bcaf3e81141b3464b0bf8753556d7757377cc52e4092
+Name: MiSans
+Installed-Size: 99070
+Description: MiSans 10 字重 + 可变字体（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 MiSans 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.harmonyos
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.harmonyos_1.0.0_all.deb
+Size: 39892156
+MD5sum: e752d52db612717c2c602f4052188b2e
+SHA1: 91299efb306b54b755475a4ba2368d02995c9c54
+SHA256: 52da25017ecbfa28c2e53b8b4fc1dbd4cd806e7ff8fb93751d5979d3f1a2abac
+Name: 鸿蒙黑体
+Installed-Size: 57868
+Description: HarmonyOS Sans SC 7 字重（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 鸿蒙黑体 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.wenkai
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.wenkai_1.0.0_all.deb
+Size: 27876764
+MD5sum: 3939392a0b5b855aa1315641f4b01a21
+SHA1: f3ee416b8f00a318e0b24406b488c826a38e9613
+SHA256: 8d5b8c9c62559d4cb491259930860a08f1ade760a44a2c99c316b867ba2c44eb
+Name: 霞鹜文楷
+Installed-Size: 53275
+Description: 霞鹜文楷 Regular / Light（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 霞鹜文楷 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.neoixihei
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.neoixihei_1.0.0_all.deb
+Size: 5691654
+MD5sum: 1f7abc8d9a537e459746289c6059acff
+SHA1: 823cf1399153dc0b3d04b74d22463c2d1bf9bd03
+SHA256: 9a608909be4762b1cf9ed7b4448450e14b3366ce1e5fedcf9f07984e6531002c
+Name: 霞鹜新晰黑＋
+Installed-Size: 8818
+Description: 霞鹜新晰黑＋（扩展字集）（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 霞鹜新晰黑＋ 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.yozai
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.yozai_1.0.0_all.deb
+Size: 9967530
+MD5sum: 3454a195a0b47bfb4947dfc671af1983
+SHA1: d0499172d02436b0d13146d296dadd3cf9327ad8
+SHA256: f1ec3ed418ed94399e7255fa55d0063e71509f40b7143534187c6030504c92d2
+Name: 悠哉字体
+Installed-Size: 15239
+Description: 悠哉字体（手写风）（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 悠哉字体 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.markergothic
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.markergothic_1.0.0_all.deb
+Size: 1986186
+MD5sum: cc5d39427948fb899e8c48b8afc5888b
+SHA1: d6afd580119f1aad57fde4ffb1160f39ae9a3155
+SHA256: 90288c4ce400390ecb533b6c0395b118ec301da9e37d2f4a2fb7d8fd2fb6e992
+Name: 霞鹜漫黑
+Installed-Size: 3536
+Description: 霞鹜漫黑（马克笔手写）（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 霞鹜漫黑 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.smileysans
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.smileysans_1.0.0_all.deb
+Size: 3260192
+MD5sum: 7a815b4faee9944711791b14abf7f018
+SHA1: ef437b493f71de482bcd0ca17b42d1a97620b338
+SHA256: a46ff292d5307fda32698dec309450a91576295545cd6adf2b1f8af3f60d5cc9
+Name: 得意黑
+Installed-Size: 4525
+Description: 得意黑（倾斜标题黑体）（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 得意黑 并应用即可。
+Author: Sukigisk
+
+Package: com.sukigisk.font.zpix
+Version: 1.0.0
+Architecture: all
+Maintainer: Sukigisk
+Section: Fonts
+Priority: optional
+Filename: com.sukigisk.font.zpix_1.0.0_all.deb
+Size: 1295102
+MD5sum: 02d2f45ddcdb49b74f2e2bfedc5a443d
+SHA1: d059531b1a6cf22a49ab4cb58bfb3b564a456e75
+SHA256: 17bbb39f1f2822d5e13c18bfd9ef6a2abc012ff0f276a22cd074d653a62f9dd4
+Name: Zpix 最像素
+Installed-Size: 4571
+Description: Zpix 像素字体（iOS 越狱 A-Font 字体包）
+ 字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
+ 安装后打开 A-Font 选择 Zpix 最像素 并应用即可。
+Author: Sukigisk
