@@ -42060,22 +42060,6 @@ Author: Microsoft Corporation
 Description: Microsoft Edge 46.3.30 for iOS (arm64 rootless, 来自 ipa 重打包), 安装到 /var/jb/Applications, 保留原签名
 Installed-Size: 84920
 
-Package: com.applemac13.shellenv
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: AppleMac13 <applemac13@users.noreply.github.com>
-Depends: firmware (>= 13.0)
-Section: System
-Filename: com.applemac13.shellenv_1.0.0_iphoneos-arm64.deb
-Size: 1778
-MD5sum: ec7172ecd4aca1199f703553f6596a82
-SHA1: 7c70802511d14b09ba650cf8a8b70b903e7a8a3a
-SHA256: 30e2f3436f8dbb289fa2967c0c11f385887ea0d685a05b09678805456dcde304
-Name: Shell Environment (profile.d)
-Author: AppleMac13
-Description: Bash login environment for jailbroken iOS (Procursus profile + profile.d), 安装到 /var/jb/etc
-Installed-Size: 10
-
 Package: com.applemac13.shellenv.rootful
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -42091,3 +42075,21 @@ Name: Shell Environment (profile.d)
 Author: AppleMac13
 Description: Bash login environment for jailbroken iOS (Procursus profile + profile.d), 安装到 /etc
 Installed-Size: 10
+
+Package: com.applemac13.shellenv
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Priority: optional
+Maintainer: AppleMac13 <applemac13@users.noreply.github.com>
+Depends: firmware (>= 13.0)
+Section: System
+Filename: com.applemac13.shellenv_1.0.1_iphoneos-arm64.deb
+Size: 1976
+MD5sum: a975038b50cfdbb01a039876ddd88d3b
+SHA1: bd1e9cec698034bf0b99e8be58229dc6b60c2743
+SHA256: dfee378dad3075bb7d4bee6391eef39a38c1a67312212e8c8dfec54ad18b5773
+Name: Shell Environment (profile.d)
+Author: AppleMac13
+Description: Bash login environment (Procursus profile + profile.d), 同时装到 /var/jb/etc 与 /etc
+Installed-Size: 20
+
