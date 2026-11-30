@@ -42093,3 +42093,20 @@ Author: AppleMac13
 Description: Bash login environment (Procursus profile + profile.d), 同时装到 /var/jb/etc 与 /etc
 Installed-Size: 20
 
+Package: wiki.qaq.fila
+Version: 0.8.4
+Architecture: iphoneos-arm64
+Priority: optional
+Maintainer: AppleMac13 <applemac13@users.noreply.github.com>
+Depends: firmware (>= 15.0)
+Section: Utilities
+Filename: wiki.qaq.fila_0.8.4_iphoneos-arm64.deb
+Size: 21192478
+MD5sum: 3c387bc0f99682ae8eb0b2811417ee67
+SHA1: feeedb497e82279a53d04591c6ef9a90291b6ec0
+SHA256: c08e7c7c2a2d4758b7a8c3fbe54079412517760e6fa1aadc2e3c49f6defcd7b9
+Name: Fila
+Author: qaq.wiki
+Description: Fila — 文件管理与终端工具（rootless 重打包，装到 /var/jb/Applications）
+Installed-Size: 84030
+
