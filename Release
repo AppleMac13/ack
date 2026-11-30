@@ -3,19 +3,19 @@ Label: ACK Repo
 Suite: stable
 Version: 1.0
 Codename: raphael
-Date: Mon, 30 Nov 2026 10:23:55 +0000
+Date: Mon, 30 Nov 2026 11:09:16 +0000
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: consolidated local tweak repo
 MD5Sum:
- 39cd7650f3be7f1bfb0a758985d0b8e3 1688510 Packages
- 61a9d540496f9fd795e463223ca16d32 399508 Packages.gz
- bd708bae9e209dc9a8c2dfdddb25f53a 320301 Packages.bz2
+ 17f3171424afcaab06b769d5f9c2bb58 1689146 Packages
+ 045651ad0e1f8ab2f2cd0060f97ff726 399645 Packages.gz
+ ba861324ac0934672c22710920813f4e 320397 Packages.bz2
 SHA1:
- 3ab3022de79c832dc67121f0ca3cf0b516e1462d 1688510 Packages
- 3e68d8aad872df10c9a7ad3430676e999f0a07ef 399508 Packages.gz
- 6dab214e4f7c910372cf7723d53b664e6e62e9bb 320301 Packages.bz2
+ dee51d8c26efd9270aa06fc523fee9a2f5956960 1689146 Packages
+ bee225386bd0d6364b30729ca82af1f123c7204b 399645 Packages.gz
+ 4a9c4169e44529cdc6fd7fa3f3f79a6adc892000 320397 Packages.bz2
 SHA256:
- 6f88c2fa7e914019a346e958e06b6abc83c5b45846b1eaee9fe863b355fd632f 1688510 Packages
- 5ccb6ac4f32c1b8a3cc73f3ba64903cb20f502ae648a9d67dcf5b70d356a53da 399508 Packages.gz
- 81eb7ccbc8df205c8b8f6675f5d080d581baa5f1f7afb7c1e99d04c2a4b1850f 320301 Packages.bz2
+ 759e4b070de105cc9670fed53e6b92f65088352799297c17c46ce1eae5c33124 1689146 Packages
+ f60fb42664ed4acc8413501c0fef88a8ca6bd8346e96c5274b082907c14a7ac7 399645 Packages.gz
+ a9bbc9c7b49ebcaea3dc3d34d147d0b2f2654e7bda1ec3e4b4f789d6350689c3 320397 Packages.bz2

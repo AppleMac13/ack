@@ -42043,3 +42043,19 @@ Name: Microsoft Edge
 Author: Microsoft Corporation
 Description: Microsoft Edge 46.3.30 for iOS (arm64, 来自 ipa 重打包), 安装到 /Applications, 保留原签名与 Intune/Citrix 框架
 Installed-Size: 84600
+
+Package: com.microsoft.msedge.arm64
+Version: 46.3.30
+Architecture: iphoneos-arm64
+Maintainer: AppleMac13 <applemac13@users.noreply.github.com>
+Depends: firmware (>= 10.0)
+Section: Utilities
+Filename: com.microsoft.msedge.arm64_46.3.30_iphoneos-arm64.deb
+Size: 35327342
+MD5sum: 91cc3d7921d2f60a5bd966ec6c1b4d5a
+SHA1: 9f96b98267598216137141dbc85be264afd71a1f
+SHA256: 76181e3cab95818d4e39964474f30722134378eb11223be644a9c8417739444a
+Name: Microsoft Edge
+Author: Microsoft Corporation
+Description: Microsoft Edge 46.3.30 for iOS (arm64 rootless, 来自 ipa 重打包), 安装到 /var/jb/Applications, 保留原签名
+Installed-Size: 84920
