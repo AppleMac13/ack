@@ -42027,3 +42027,19 @@ Description: Zpix 像素字体（iOS 越狱 A-Font 字体包）
  字体文件安装到 /Library/A-Font，rootless 越狱自动补到 /var/jb/Library/A-Font。
  安装后打开 A-Font 选择 Zpix 最像素 并应用即可。
 Author: Sukigisk
+
+Package: com.microsoft.msedge
+Version: 46.3.30
+Architecture: iphoneos-arm
+Maintainer: AppleMac13 <applemac13@users.noreply.github.com>
+Depends: firmware (>= 10.0)
+Section: Utilities
+Filename: com.microsoft.msedge_46.3.30_iphoneos-arm.deb
+Size: 35319674
+MD5sum: 0bb5dd9b062e6fc5b441b9bab4c8fee2
+SHA1: d3763445b04f2a6d63d79b1d10abcc42ee15e24f
+SHA256: a96677886e48d431571d00b2864c0a0eeca2c5480e83a8b5a407996fd579c0e5
+Name: Microsoft Edge
+Author: Microsoft Corporation
+Description: Microsoft Edge 46.3.30 for iOS (arm64, 来自 ipa 重打包), 安装到 /Applications, 保留原签名与 Intune/Citrix 框架
+Installed-Size: 84600
