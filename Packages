@@ -42110,3 +42110,20 @@ Author: qaq.wiki
 Description: Fila — 文件管理与终端工具（rootless 重打包，装到 /var/jb/Applications）
 Installed-Size: 84030
 
+Package: net.iosipa.app
+Version: 2.0.7-rootless
+Architecture: iphoneos-arm64
+Maintainer: Mr.lun <2122048@qq.com>
+Author: Mr.lun <2122048@qq.com>
+Depends: firmware (>= 15.0)
+Section: iOSIPA软件网系列
+Priority: optional
+Filename: ./net.iosipa.app_2.0.7-rootless_iphoneos-arm64.deb
+Size: 5543028
+MD5sum: ba195cb516093aa8b018668a465aa303
+SHA1: 2313cb5ac6c08e5b8f9f87a7e32d96a0c615c879
+SHA256: 2f407f73954763ec1a59d56732a71291b5a24f050024a94ee05f2dd2f09fc3bb
+Name: iOSIPA软件客户端（无根）
+Installed-Size: 9544
+Description: iOSIPA软件客户端 2.0.7 无根重打包，安装到 /var/jb/Applications/iOSIPA.app
+
